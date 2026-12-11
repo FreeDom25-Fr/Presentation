@@ -1,2 +1,2 @@
 # Presentation
-Ce site est une présentation de ma perso,,
+Ce site est une présentation de ma personne
